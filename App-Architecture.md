@@ -8,7 +8,9 @@ The application is a monolith (with satellite services as desired). The monolith
   - If there are extremely common constants, types, or functions, they live here.
 - `eras`, `users`, etc are the primary CRUD modules/packages of the system.
   - It is discouraged for packages to directly update tables that are not owned by them.
+  - Each package will define its HTTP handlers.
   - For more on these modules/packages and what tables they own, see their embedded package docs file `pkgdocs.go`.
 - `features` is a superdirectory that contains directories for miscellaneous features that otherwise defy categorization.
+  - Each feature package will define its HTTP handlers.
   - For more on these modules, see their embedded package docs file `pkgdocs.go`.
 - `cmd/world-one` is the entrypoint into the system and it serves HTTP APIs.
