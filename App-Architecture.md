@@ -6,7 +6,8 @@ The application is a monolith (with satellite services as desired). The monolith
 - `common` is the semi base layer with global types and functions. In general, this should be kept narrow/shallow/small. Here are some examples of what can be contained here:
   - If a domain type exists alongside the DB type, it will live here.
   - If there are extremely common constants, types, or functions, they live here.
-- `eras`, `users`, etc are the primary CRUD modules of the system.
+- `eras`, `users`, etc are the primary CRUD modules/packages of the system.
+  - It is discouraged for packages to directly update tables that are not owned by them.
   - For more on these modules, see their embedded package docs file `pkgdocs.go`.
 - `features` is a superdirectory that contains directories for miscellaneous features that otherwise defy categorization.
   - For more on these modules, see their embedded package docs file `pkgdocs.go`.
