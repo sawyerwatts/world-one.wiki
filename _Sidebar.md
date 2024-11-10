@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>Primary CRUD Modules
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>eras</li>
+      <li>users</li>
     </ul>
 </li>
 </ul>
