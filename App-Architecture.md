@@ -7,5 +7,7 @@ The application is a monolith (with satellite services as desired). The monolith
   - If a domain type exists alongside the DB type, it will live here.
   - If there are extremely common constants, types, or functions, they live here.
 - `eras`, `users`, etc are the primary CRUD modules of the system.
+  - For more on these modules, see their embedded package docs.
 - `features` is a superdirectory that contains directories for miscellaneous features that otherwise defy categorization.
+  - For more on these modules, see their embedded package docs.
 - `cmd/world-one` is the entrypoint into the system and it serves HTTP APIs.
