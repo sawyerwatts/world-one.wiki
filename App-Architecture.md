@@ -1,4 +1,4 @@
-The application is a monolith (with satellite services as desired), because if it's good enough for StackOverflow, it's probably good enough for me. The monolith itself is a blend of layered architecture and modular monolith. Consider the following diagram:
+The application is a monolith (with satellite services as desired), because if it's good enough for StackOverflow, it's probably good enough for my side project. The monolith itself is a blend of layered architecture and modular monolith. Consider the following diagram:
 
 ![image](https://github.com/user-attachments/assets/cb4dad62-8f28-455f-8a64-6e78c752a09f)
 
