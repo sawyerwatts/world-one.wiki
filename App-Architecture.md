@@ -7,7 +7,7 @@ The application is a monolith (with satellite services as desired), because if i
   - If a domain type exists alongside the DB type, it will live here.
   - If there are extremely common constants, types, or functions, they live here.
 - `eras`, `users`, etc are the primary CRUD modules/packages of the system.
-  - It is discouraged for packages to directly update tables that are not owned by them. Additionally, a package will contain a more domain-appropriate repositories - look for this before just using another package's table queries.
+  - It is discouraged for packages to directly update tables that are not owned by them. Additionally, a package will contain a more domain-appropriate `Queries` services - look for this before just using another package's table queries.
   - Each package will define its HTTP handlers.
   - For more on these modules/packages and what tables they own, see their embedded package docs file `pkgdocs.go`.
 - `features` is a superdirectory that contains directories for miscellaneous features that otherwise defy categorization.
