@@ -6,6 +6,7 @@ The application is a monolith (with satellite services as desired), because if i
 - `common` is the semi base layer with global types and functions, and misc cross-cutting concerns that don't otherwise have their own package. In general, this should be kept narrow/shallow/small. Here are some examples of what can be contained here:
   - If a domain type exists alongside the DB type, it will live here.
   - If there are extremely common constants, types, or functions, they live here.
+  - Middleware will usually live in a subpackage of `Common` as they are likely to be used by various services.
 - `eras`, `users`, etc are the primary CRUD modules/packages of the system.
   - It is discouraged for packages to directly update tables that are not owned by them. Additionally, a package will contain a more domain-appropriate `Queries` services - look for this before just using another package's table queries.
   - Each package will define its HTTP handlers.
